@@ -16,3 +16,7 @@ This tool provides a user-friendly interface for annotating images and video. It
 
 ## 📜 License
 This project is licensed under the MIT License.
+## 💻 How to Run
+1. Clone the repository: `git clone https://github.com/masigamelvin1-coder/smart-label-tool-.git`
+2. Install dependencies: `pip install -r requirements.txt`
+3. Launch the app: `python app.py`
